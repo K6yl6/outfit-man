@@ -1,0 +1,8 @@
+
+{
+  "name": "Outfit Man",
+  "description": "A retro-styled, Game Boy-inspired wardrobe manager and outfit planner that uses rule-based logic for styling and AI for automated clothing descriptions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

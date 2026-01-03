@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outfit Man</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'VT323', monospace;
+      background-color: #2c3e50;
+      user-select: none;
+    }
+    /* GameBoy Screen Gradient Effect */
+    .gb-screen-tint {
+      background-color: #9bbc0f;
+      background-image: linear-gradient(rgba(155, 188, 15, 0.1) 50%, rgba(139, 172, 15, 0.1) 50%);
+      background-size: 100% 4px;
+    }
+    /* Hide scrollbar but keep functionality */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #8bac0f;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #306230;
+    }
+    .pixel-border {
+      box-shadow: 
+        0 -4px 0 0 #0f380f,
+        0 4px 0 0 #0f380f,
+        -4px 0 0 0 #0f380f,
+        4px 0 0 0 #0f380f;
+    }
+    .pixel-button:active {
+      transform: translateY(2px);
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="m-0 p-0 overflow-hidden">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
