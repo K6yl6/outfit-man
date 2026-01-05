@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://your-github-username.github.io/outfit-man/", 
+  "homepage": "https://k6yl6.github.io/outfit-man/", 
   "scripts": {
     "dev": "vite",
     "build": "vite build",
